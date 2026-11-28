@@ -52,6 +52,8 @@ jobs:
   release:
     if: github.repository_owner == 'pypa'
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
     - uses: actions/checkout@v4
     - name: Set up Python
@@ -66,11 +68,7 @@ jobs:
       id: version
       run: echo "version=$(python setup.py --version 2>/dev/null)" >> $GITHUB_OUTPUT
     - name: Tag
-      uses: actions/create-release@v1
       env:
-        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      with:
-        tag_name: ${{ steps.version.outputs.version }}
-        release_name: ${{ steps.version.outputs.version }}
-        draft: false
-        prerelease: false
+        GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        VERSION: ${{ steps.version.outputs.version }}
+      run: gh release create "$VERSION" --target "$GITHUB_SHA" --title "$VERSION" --notes ""
