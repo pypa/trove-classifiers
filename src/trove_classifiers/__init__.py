@@ -761,6 +761,7 @@ sorted_classifiers: List[str] = [
     "Topic :: Scientific/Engineering :: Instrument Drivers",
     "Topic :: Scientific/Engineering :: Instrument Drivers :: IVI Conformant",
     "Topic :: Scientific/Engineering :: Interface Engine/Protocol Translator",
+    "Topic :: Scientific/Engineering :: Life Cycle Assessment",
     "Topic :: Scientific/Engineering :: Mathematics",
     "Topic :: Scientific/Engineering :: Medical Science Apps.",
     "Topic :: Scientific/Engineering :: Oceanography",
