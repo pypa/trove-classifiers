@@ -230,6 +230,7 @@ sorted_classifiers: List[str] = [
     "Framework :: Pyodide",
     "Framework :: Pyramid",
     "Framework :: Pytest",
+    "Framework :: Qiskit",
     "Framework :: Review Board",
     "Framework :: Robot Framework",
     "Framework :: Robot Framework :: Library",
